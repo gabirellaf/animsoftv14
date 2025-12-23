@@ -1,0 +1,7 @@
+{
+    "part_name": "cube.presetpart",
+    "preset_name": "cube.preset",
+    "mesh_file": "cube.presetpart.cube.preset.mesh",
+    "icon_file": "cube.presetpart.cube.preset.png",
+    "version": 1
+}

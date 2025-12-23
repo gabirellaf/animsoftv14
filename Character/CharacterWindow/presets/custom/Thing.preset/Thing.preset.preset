@@ -1,0 +1,36 @@
+{
+    "preset_name": "Thing.preset",
+    "parts": [
+        {
+            "part_name": "right wing",
+            "preset_name": "UnsavedPreset",
+            "preset_file": "presets/UnsavedPreset/right wing.UnsavedPreset.preset",
+            "icon_file": "presets/UnsavedPreset/right wing.UnsavedPreset.png",
+            "tile_position": [
+                240,
+                200
+            ]
+        },
+        {
+            "part_name": "left wing",
+            "preset_name": "UnsavedPreset",
+            "preset_file": "presets/UnsavedPreset/left wing.UnsavedPreset.preset",
+            "icon_file": "presets/UnsavedPreset/left wing.UnsavedPreset.png",
+            "tile_position": [
+                0,
+                200
+            ]
+        },
+        {
+            "part_name": "middle cube",
+            "preset_name": "UnsavedPreset",
+            "preset_file": "presets/UnsavedPreset/middle cube.UnsavedPreset.preset",
+            "icon_file": "presets/UnsavedPreset/middle cube.UnsavedPreset.png",
+            "tile_position": [
+                120,
+                200
+            ]
+        }
+    ],
+    "version": 1
+}

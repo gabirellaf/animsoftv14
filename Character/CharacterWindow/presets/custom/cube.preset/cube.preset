@@ -1,0 +1,15 @@
+{
+    "preset_name": "cube",
+    "parts": [
+        {
+            "part_name": "cube.presetpart",
+            "type": "cube",
+            "icon_file": "cube.presetpart.cube.preset.png",
+            "mesh_file": "cube.presetpart.cube.preset.mesh",
+            "position": [0, 0, 0],
+            "rotation": [0, 0, 0],
+            "scale": [1, 1, 1]
+        }
+    ],
+    "version": 1
+}

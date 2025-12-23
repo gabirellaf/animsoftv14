@@ -1,0 +1,36 @@
+{
+    "preset_name": "rectangle_and_his_hat.preset",
+    "parts": [
+        {
+            "part_name": "rectangle",
+            "preset_name": "UnsavedPreset",
+            "preset_file": "presets/UnsavedPreset/rectangle.UnsavedPreset.preset",
+            "icon_file": "presets/UnsavedPreset/rectangle.UnsavedPreset.png",
+            "tile_position": [
+                180,
+                -200
+            ]
+        },
+        {
+            "part_name": "rectangle",
+            "preset_name": "UnsavedPreset",
+            "preset_file": "presets/UnsavedPreset/rectangle.UnsavedPreset.preset",
+            "icon_file": "presets/UnsavedPreset/rectangle.UnsavedPreset.png",
+            "tile_position": [
+                120,
+                280
+            ]
+        },
+        {
+            "part_name": "rectangle's hat",
+            "preset_name": "UnsavedPreset",
+            "preset_file": "presets/UnsavedPreset/rectangle's hat.UnsavedPreset.preset",
+            "icon_file": "presets/UnsavedPreset/rectangle's hat.UnsavedPreset.png",
+            "tile_position": [
+                120,
+                140
+            ]
+        }
+    ],
+    "version": 1
+}

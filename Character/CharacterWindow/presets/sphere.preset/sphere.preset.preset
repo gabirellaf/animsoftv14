@@ -1,0 +1,16 @@
+{
+    "preset_name": "sphere.preset",
+    "parts": [
+        {
+            "part_name": "sphere",
+            "preset_name": "UnsavedPreset",
+            "preset_file": "presets/UnsavedPreset/sphere.UnsavedPreset.preset",
+            "icon_file": "presets/UnsavedPreset/sphere.UnsavedPreset.png",
+            "tile_position": [
+                120,
+                200
+            ]
+        }
+    ],
+    "version": 1
+}

@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3:*)",
+      "Bash(source:*)",
+      "Bash(python run_character_window.py:*)",
+      "Bash(python -c:*)",
+      "Bash(timeout 5 python3:*)",
+      "Bash(pkill:*)",
+      "Bash(python:*)",
+      "Bash(cat:*)",
+      "Bash(sips:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

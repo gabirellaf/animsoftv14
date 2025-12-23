@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod:*)",
+      "Bash(pkill:*)",
+      "Bash(../../venv/bin/python:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

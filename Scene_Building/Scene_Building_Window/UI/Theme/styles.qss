@@ -1,0 +1,106 @@
+/* ======================================================
+   AnimSoft v14 – Scene Building
+   Global Styles (QSS)
+   ====================================================== */
+
+/* ---------- Base ---------- */
+
+QWidget {
+    background-color: #ffffff;
+    color: #1f2933;
+    font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+    font-size: 13px;
+}
+
+/* ---------- Frames & Panels ---------- */
+
+QFrame {
+    background-color: #ffffff;
+}
+
+/* Sub-panels (headers, inner strips) */
+QFrame[subpanel="true"] {
+    background-color: #f7f9fc;
+}
+
+/* ---------- Buttons ---------- */
+
+QPushButton {
+    background-color: #eef2f8;
+    border: none;
+    border-radius: 8px;
+    padding: 6px;
+}
+
+QPushButton:hover {
+    background-color: #e2e8f3;
+}
+
+QPushButton:pressed {
+    background-color: #d6deea;
+}
+
+QPushButton:disabled {
+    background-color: #f3f6fb;
+    color: #9aa5b1;
+}
+
+/* Icon-only buttons (like collapse arrows) */
+QPushButton[iconOnly="true"] {
+    background-color: transparent;
+    padding: 0;
+}
+
+QPushButton[iconOnly="true"]:hover {
+    background-color: #e8edf5;
+    border-radius: 6px;
+}
+
+/* ---------- Toolbars ---------- */
+
+QFrame[role="mini-toolbar"] {
+    background-color: #f3f6fb;
+    border-bottom: 1px solid #d6dde8;
+}
+
+QFrame[role="main-toolbar"] {
+    background-color: #ffffff;
+    border-bottom: 1px solid #d6dde8;
+}
+
+/* ---------- Tabs ---------- */
+
+QPushButton[role="tab"] {
+    background-color: #eef2f8;
+    border-radius: 8px;
+}
+
+QPushButton[role="tab"]:hover {
+    background-color: #e2e8f3;
+}
+
+QPushButton[role="tab"]:checked {
+    background-color: #d6deea;
+}
+
+/* ---------- Viewport ---------- */
+
+QFrame[role="viewport"] {
+    background-color: #cfe9ff;
+}
+
+/* ---------- Scrollbars (future-proofing) ---------- */
+
+QScrollBar:vertical {
+    width: 10px;
+    background: transparent;
+}
+
+QScrollBar::handle:vertical {
+    background-color: #cfd8e6;
+    border-radius: 5px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background-color: #b9c6d8;
+}

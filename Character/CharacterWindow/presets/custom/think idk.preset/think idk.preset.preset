@@ -1,0 +1,16 @@
+{
+    "preset_name": "think idk.preset",
+    "parts": [
+        {
+            "part_name": "unsaved_part",
+            "preset_name": "",
+            "preset_file": null,
+            "icon_file": null,
+            "tile_position": [
+                120,
+                200
+            ]
+        }
+    ],
+    "version": 1
+}
